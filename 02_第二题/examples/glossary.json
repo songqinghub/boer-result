@@ -1,0 +1,41 @@
+[
+  {
+    "term_id": "reference-channel",
+    "source": "reference channel",
+    "target": "参考通道",
+    "source_segment_id": "l0003",
+    "note": "稳定时间参考组",
+    "source_aliases": [],
+    "retired_target_terms": [],
+    "aliases": [],
+    "ids": [],
+    "case_sensitive": false,
+    "bind_quantity": true
+  },
+  {
+    "term_id": "trial-channel",
+    "source": "trial channel",
+    "target": "试验通道",
+    "source_segment_id": "l0003",
+    "note": "稳定时间试验组",
+    "source_aliases": [],
+    "retired_target_terms": [],
+    "aliases": [],
+    "ids": [],
+    "case_sensitive": false,
+    "bind_quantity": true
+  },
+  {
+    "term_id": "estimator",
+    "source": "estimator",
+    "target": "估计器",
+    "source_segment_id": "l0005",
+    "note": "依原句定义",
+    "source_aliases": [],
+    "retired_target_terms": [],
+    "aliases": [],
+    "ids": [],
+    "case_sensitive": false,
+    "bind_quantity": false
+  }
+]

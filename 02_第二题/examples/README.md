@@ -3,7 +3,7 @@
 合成遥测材料，batch.json 保存示意译文。解压至干净目录后，在 paper-translation 下运行。需要 Python 3.8+。
 
 ```sh
-python -S scripts/workflow.py --work work --output out start --case examples/case.json --glossary examples/glossary.tsv
+python -S scripts/workflow.py --work work --output out start --case examples/case.json --glossary examples/glossary.json
 python -S scripts/read_source.py examples/source.txt work/draft.json
 python -S scripts/workflow.py --work work --output out freeze work/draft.json
 python -S scripts/workflow.py --work work --output out next --size 2 --word-budget 550
