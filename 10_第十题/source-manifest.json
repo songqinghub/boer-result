@@ -1,0 +1,200 @@
+{
+  "version": "v1.2.1",
+  "zip": "tex-evidence-build-v1.2.1-skill.zip",
+  "zip_sha256": "f862da819bcf676465ad181226e26b9f1fcab3eb0fef1203e179aef2b81b573e",
+  "zip_bytes": 89938,
+  "resource_count": 38,
+  "resource_bytes": 244499,
+  "resources": [
+    {
+      "path": "example/bindings.json",
+      "bytes": 791,
+      "sha256": "57925cdeac3695a8899be5608817b4af3c6b99bae9c919b2622d1db1586d57e7"
+    },
+    {
+      "path": "example/case.json",
+      "bytes": 991,
+      "sha256": "52f1f5fc0f7cf92ec2f594193ae211c263ef7cb6d10838f0dbb87de8b0d38feb"
+    },
+    {
+      "path": "example/data/notes.md",
+      "bytes": 154,
+      "sha256": "4519b43ccf2880a6d89b7630ac14e6a327d029b721d333b9c4c20d886e85b088"
+    },
+    {
+      "path": "example/data/observations.csv",
+      "bytes": 102,
+      "sha256": "024fa8fc877f5b78a12e56d4526e808b2ebf1c49d0161e1b5b86cc81f48bb0c5"
+    },
+    {
+      "path": "example/data/signed.md",
+      "bytes": 201,
+      "sha256": "355407739eab9972eb484c02ded49d9dd89d024fd6e5d0ee79705a4e02357749"
+    },
+    {
+      "path": "example/decisions.json",
+      "bytes": 929,
+      "sha256": "ce5e6fa167e05704183993138cd7b015589d0d948a74dba08661ff62416d6296"
+    },
+    {
+      "path": "example/facts.json",
+      "bytes": 2836,
+      "sha256": "5ec420baa69e7c63684a522ff53be5912bca1fa523deae0aba1c8be4306d42ae"
+    },
+    {
+      "path": "example/paper/main.tex",
+      "bytes": 398,
+      "sha256": "a7b6e11669894eae794282697f5e70de3d03590f5014ab240deabd83817ca36b"
+    },
+    {
+      "path": "example/paper/references.bib",
+      "bytes": 177,
+      "sha256": "84e8bec755c3ca34b9e9f41dc4ad068c03e3c67844ec039f55e14fe5bd130599"
+    },
+    {
+      "path": "example/paper/sections/methods.tex",
+      "bytes": 479,
+      "sha256": "22db859cbc23521f1c19029be3902fd102d72a88a41bee1f4ac8abe92b8451ac"
+    },
+    {
+      "path": "example/paper/sections/results.tex",
+      "bytes": 570,
+      "sha256": "e96814f7e6ccf1b0e4346c638366d030a2993c22dc0a1db746d2340169f01aaa"
+    },
+    {
+      "path": "example/result.next.json",
+      "bytes": 497,
+      "sha256": "f5055c2cdaa503e5d90b6d295a61362f31596adf963562644a1ebd7cea9449a4"
+    },
+    {
+      "path": "example/run.py",
+      "bytes": 2899,
+      "sha256": "0e45b28850e8d4ab5c8dd77e1e23ce1f3e02573694b156d113f27ea31b5348b8"
+    },
+    {
+      "path": "example/structured_demo.py",
+      "bytes": 5177,
+      "sha256": "f7b3dd4b6f36f380d486c2fd5451197f6f8c0ffd7d8f94fca536a59a261d3e2d"
+    },
+    {
+      "path": "example/task.md",
+      "bytes": 220,
+      "sha256": "bc068919cc1ff22a356bd36f60234559789c54460ed68246341555e319e14b1e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2193,
+      "sha256": "8f3de14a14a303d7aa57d8588bc24491ef6487326ebb3862ccf23dbf6cb5e368"
+    },
+    {
+      "path": "references/bindings.md",
+      "bytes": 1600,
+      "sha256": "9f92c78dd0a42f67ab9d0a97e24302e38837d51bda51c63168b0ad972905c023"
+    },
+    {
+      "path": "references/build.md",
+      "bytes": 3585,
+      "sha256": "3bf339edbb6105acaa52ee3b5eb94e7fa641f4358408295ba79c0d1eb02fcee5"
+    },
+    {
+      "path": "references/delivery.md",
+      "bytes": 1999,
+      "sha256": "b0d0a1a750ce9448ffdadd71334441533d222474f418529860fa347ec01df7c0"
+    },
+    {
+      "path": "references/evidence.md",
+      "bytes": 2404,
+      "sha256": "a0977f573d533e7e297ee09285c0175125215f1c28b412b03155b6372afd7237"
+    },
+    {
+      "path": "references/facts.md",
+      "bytes": 2216,
+      "sha256": "e6d49c58c516597258675b68b646dc3455110a84506a79b71907c0bc3478b98c"
+    },
+    {
+      "path": "references/runtime.md",
+      "bytes": 2946,
+      "sha256": "e5e5d39c0409b1b54baa33458963b6c1da9fe6bf38ee94ead84760e10e70e52f"
+    },
+    {
+      "path": "references/structured.md",
+      "bytes": 6509,
+      "sha256": "5aaa08f3a35a2dca93bba10e0d99784f7763ca2e8f038ca98083e1bbcdb9ceb0"
+    },
+    {
+      "path": "scripts/artifact_io.py",
+      "bytes": 13273,
+      "sha256": "e2c6a37cd97af866522f083af307cf9579c9bef814854c339996d780dd2a1efd"
+    },
+    {
+      "path": "scripts/build.py",
+      "bytes": 41248,
+      "sha256": "c7f0ffa835290442a4647004877327b51db93c63992f15e8be9ead9767bc5819"
+    },
+    {
+      "path": "scripts/check_facts.py",
+      "bytes": 10205,
+      "sha256": "8d6dddf65bf98097d84d442e26f1933c9426f600a9fcc1ac4f5a35f0e12e18e0"
+    },
+    {
+      "path": "scripts/check_result.py",
+      "bytes": 24060,
+      "sha256": "29ffbbe9b30bf9cd6529f3392b45501713c6f264592483861af4c3ad3d966721"
+    },
+    {
+      "path": "scripts/citations.py",
+      "bytes": 7488,
+      "sha256": "8fbfa43327e01ab3b259552370c7e4f62c73312a620256dfbfb9eb2c92c509df"
+    },
+    {
+      "path": "scripts/handoff.py",
+      "bytes": 8206,
+      "sha256": "79d4f2f33a6a63809cd11c4000108833eacb3bfea67ac8cf949aed99614a9046"
+    },
+    {
+      "path": "scripts/manuscript.py",
+      "bytes": 29214,
+      "sha256": "71f63f17cf75656b5887ed0c13f2bfac8c191af3866e306902707da11da35eed"
+    },
+    {
+      "path": "scripts/pdf_backends.py",
+      "bytes": 5347,
+      "sha256": "5476464196e3328267d03667eb3a8ffaa2ba4b776e0e1c0fdc6459cf05b49299"
+    },
+    {
+      "path": "scripts/pdf_witness.py",
+      "bytes": 22340,
+      "sha256": "0fe6413efeba8879d4792e66835871c259b3b93ed91233fae21254e0c6b526e4"
+    },
+    {
+      "path": "scripts/research_data.py",
+      "bytes": 12196,
+      "sha256": "1db7dcea2df1f26c84451e75a9bd22f4ac642b924ee8f68d2cf8e6dd8a789f12"
+    },
+    {
+      "path": "scripts/runtime_probe.py",
+      "bytes": 2675,
+      "sha256": "46cb6a93155a7a75a536085fb94e3d8669c02fd07915eb861e997bc4d0c64041"
+    },
+    {
+      "path": "scripts/scope_table.py",
+      "bytes": 4666,
+      "sha256": "9f5b159abb78a31d88a8e5ad6bff48d1c1695af7ad2b26b64bbc2757700429e5"
+    },
+    {
+      "path": "scripts/table_cells.py",
+      "bytes": 8531,
+      "sha256": "b88e4e24ad560355458611c7e7d7f95969becc3e6a803605a10532997c18f142"
+    },
+    {
+      "path": "scripts/tex_source.py",
+      "bytes": 11239,
+      "sha256": "5a8cd8cd9c2f4df6d618203b458fe9e650af400ef7208e7b9156cbfc652b6edf"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 3938,
+      "sha256": "d790adbc23dd3a8da31abaed08bc5136ef19cb0f3da57ac2c91656e73489687e"
+    }
+  ]
+}

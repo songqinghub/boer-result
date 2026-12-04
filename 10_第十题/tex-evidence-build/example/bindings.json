@@ -1,0 +1,33 @@
+[
+  {
+    "key": "tab:voltage",
+    "kind": "table",
+    "identity_contains": "Warm-run voltage by station",
+    "call_file": "main.tex",
+    "call_contains": "tab:voltage"
+  },
+  {
+    "key": "tab:conditions",
+    "kind": "table",
+    "identity_contains": "Recorded acquisition conditions",
+    "call_file": "main.tex",
+    "call_contains": "tab:conditions"
+  },
+  {
+    "key": "eq:delta",
+    "kind": "equation",
+    "identity_contains": "\\Delta V=V_{\\mathrm{test}}-V_{\\mathrm{ref}}",
+    "call_file": "main.tex",
+    "call_contains": "eq:delta"
+  },
+  {
+    "key": "demo-note",
+    "type": "citation",
+    "metadata": {
+      "title": "Fictional Voltage Reading Protocol",
+      "year": "2026"
+    },
+    "call_file": "sections/methods.tex",
+    "call_contains": "protocol note"
+  }
+]

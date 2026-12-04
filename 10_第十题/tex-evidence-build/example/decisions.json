@@ -1,0 +1,36 @@
+[
+  {
+    "id": "warm-scope",
+    "issue": "Which run can the signed observation describe?",
+    "decision": "Use the Trial station warm run and preserve the lack of cold-start data.",
+    "state": "bounded",
+    "limit": "Cold-start performance was not measured.",
+    "evidence": [
+      {
+        "file": "signed.md",
+        "quote": "Revision scope: Trial station warm run.",
+        "role": "supports"
+      },
+      {
+        "file": "notes.md",
+        "quote": "Cold-start performance was not measured.",
+        "role": "qualifies"
+      }
+    ],
+    "targets": [
+      {
+        "file": "sections/results.tex",
+        "quote": "The signed revision governs the Trial station warm run."
+      },
+      {
+        "file": "sections/results.tex",
+        "quote": "Cold-start performance was not measured."
+      }
+    ],
+    "stale": [
+      {
+        "quote": "Cold-start performance was confirmed."
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "case_id": "voltage-interface-demo",
+  "output_contract": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "case_id",
+      "status",
+      "source",
+      "pdf",
+      "sources",
+      "changes",
+      "limits"
+    ],
+    "properties": {
+      "case_id": {
+        "const": "voltage-interface-demo"
+      },
+      "status": {
+        "enum": [
+          "complete",
+          "partial"
+        ]
+      },
+      "source": {
+        "type": "string"
+      },
+      "pdf": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "changes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      },
+      "limits": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 1
+      }
+    }
+  }
+}
