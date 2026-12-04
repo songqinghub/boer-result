@@ -1,0 +1,33 @@
+{
+  "case_id": 909,
+  "status": "partial",
+  "deliverables": {
+    "chapter": "section.md",
+    "parameter_table": "parameters.md"
+  },
+  "notes": {
+    "primary_n": 20,
+    "secondary_n": 16,
+    "threshold": "35 mV"
+  },
+  "evidence": [
+    "registry.json#/entries/0",
+    "registry.json#/entries/1",
+    "run.txt:L3-L7",
+    "protocol.txt:L2-L10",
+    "data/task.md:L1-L4",
+    "case.json#/research/environment",
+    "metrics.json#/metrics",
+    "errata.txt:L1-L2"
+  ],
+  "uncertainty": [
+    {
+      "type": "missing_material",
+      "at": "protocol.txt:L9",
+      "detail": "缺原始波形、run_gate.py 及冻结 B 组实现。汇总计数可复算。"
+    }
+  ],
+  "changes": [
+    "按 T2 脚注 a 将次要计时分母从 18 改为 16。主要接受比例分母为 20。"
+  ]
+}

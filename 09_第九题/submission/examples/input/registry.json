@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "artifact": "T2",
+      "producer": "E17",
+      "phase": "evaluation",
+      "version": "2.4.1",
+      "split": "test",
+      "status": "produced"
+    },
+    {
+      "artifact": "T2",
+      "consumer": "E40",
+      "producer": "E17",
+      "status": "cache_hit"
+    },
+    {
+      "artifact": "P2",
+      "producer": "P02",
+      "phase": "pilot",
+      "split": "validation",
+      "status": "produced"
+    }
+  ]
+}

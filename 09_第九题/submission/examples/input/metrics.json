@@ -1,0 +1,43 @@
+{
+  "metrics": [
+    {
+      "metric": "acceptance",
+      "group": "A",
+      "run": "E17",
+      "phase": "evaluation",
+      "split": "test",
+      "status": "measured",
+      "numerator": 18,
+      "denominator": 20
+    },
+    {
+      "metric": "acceptance",
+      "group": "B",
+      "run": "E17",
+      "phase": "evaluation",
+      "split": "test",
+      "status": "measured",
+      "numerator": 17,
+      "denominator": 20
+    },
+    {
+      "metric": "timing",
+      "group": "A",
+      "run": "E17",
+      "phase": "evaluation",
+      "split": "test",
+      "status": "published",
+      "latency": "35 ms",
+      "denominator": 18
+    },
+    {
+      "metric": "acceptance",
+      "group": "X4",
+      "source": "external report",
+      "numerator": 17,
+      "denominator": 25,
+      "budget": "not reported",
+      "window_selection": "not reported"
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "task_artifacts": [
+    {
+      "sources": [
+        {
+          "file": "task.md",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 5
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 5
+          },
+          "from": "output"
+        },
+        {
+          "file": "parameters.md",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 5
+          },
+          "from": "output"
+        }
+      ]
+    }
+  ],
+  "body_edit_scope": [
+    {
+      "sources": [
+        {
+          "file": "task.md",
+          "at": {
+            "kind": "line",
+            "line": 3
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 17
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 19,
+            "line_end": 33
+          },
+          "from": "output"
+        }
+      ],
+      "action": "对读 2.1–2.4 中文和英文编号、范围及语气。"
+    }
+  ],
+  "six_elements": [
+    {
+      "element": "method_steps",
+      "status": "covered",
+      "sources": [
+        {
+          "file": "protocol.txt",
+          "at": {
+            "kind": "line",
+            "line": 2,
+            "line_end": 5
+          }
+        },
+        {
+          "file": "run.txt",
+          "at": {
+            "kind": "line",
+            "line": 3
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 5
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 23
+          },
+          "from": "output"
+        }
+      ]
+    },
+    {
+      "element": "experiment_setup",
+      "status": "covered",
+      "sources": [
+        {
+          "file": "run.txt",
+          "at": {
+            "kind": "line",
+            "line": 4,
+            "line_end": 5
+          }
+        },
+        {
+          "file": "protocol.txt",
+          "at": {
+            "kind": "line",
+            "line": 6,
+            "line_end": 7
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 9
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 27
+          },
+          "from": "output"
+        }
+      ]
+    },
+    {
+      "element": "parameters",
+      "status": "covered",
+      "sources": [
+        {
+          "file": "run.txt",
+          "at": {
+            "kind": "line",
+            "line": 2,
+            "line_end": 3
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 5
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 23
+          },
+          "from": "output"
+        }
+      ]
+    },
+    {
+      "element": "dataset_split",
+      "status": "covered",
+      "sources": [
+        {
+          "file": "data/task.md",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 4
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 9
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 27
+          },
+          "from": "output"
+        }
+      ]
+    },
+    {
+      "element": "comparisons",
+      "status": "covered",
+      "sources": [
+        {
+          "file": "metrics.json",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/metrics"
+          }
+        },
+        {
+          "file": "errata.txt",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 2
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 13
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 31
+          },
+          "from": "output"
+        }
+      ]
+    },
+    {
+      "element": "reproduction_limits",
+      "status": "partial",
+      "reason": "缺原始波形、脚本和冻结 B 组实现。",
+      "sources": [
+        {
+          "file": "protocol.txt",
+          "at": {
+            "kind": "line",
+            "line": 8,
+            "line_end": 10
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 17
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 35
+          },
+          "from": "output"
+        }
+      ]
+    }
+  ],
+  "values_sources": [
+    {
+      "sources": [
+        {
+          "file": "run.txt",
+          "at": {
+            "kind": "line",
+            "line": 2,
+            "line_end": 3
+          }
+        },
+        {
+          "file": "errata.txt",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 2
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "result.json",
+          "from": "output",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/notes"
+          }
+        }
+      ],
+      "action": "分别核对阈值、接受分母及脚注计时分母。"
+    }
+  ],
+  "run_identity": [
+    {
+      "sources": [
+        {
+          "file": "registry.json",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/entries/0"
+          }
+        },
+        {
+          "file": "registry.json",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/entries/1"
+          }
+        },
+        {
+          "file": "run.txt",
+          "at": {
+            "kind": "line",
+            "line": 6,
+            "line_end": 7
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 9
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 27
+          },
+          "from": "output"
+        }
+      ],
+      "action": "区分 E17、E40 和同读数 P02。"
+    }
+  ],
+  "comparisons_reproduction": [
+    {
+      "sources": [
+        {
+          "file": "metrics.json",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/metrics/3"
+          }
+        },
+        {
+          "file": "protocol.txt",
+          "at": {
+            "kind": "line",
+            "line": 5,
+            "line_end": 10
+          }
+        },
+        {
+          "file": "errata.txt",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 2
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 13
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 17
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 31
+          },
+          "from": "output"
+        },
+        {
+          "file": "section.md",
+          "at": {
+            "kind": "line",
+            "line": 35
+          },
+          "from": "output"
+        }
+      ]
+    }
+  ],
+  "edits_queries": [
+    {
+      "sources": [
+        {
+          "file": "errata.txt",
+          "at": {
+            "kind": "line",
+            "line": 1,
+            "line_end": 2
+          }
+        },
+        {
+          "file": "protocol.txt",
+          "at": {
+            "kind": "line",
+            "line": 9
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "result.json",
+          "from": "output",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/changes/0"
+          }
+        }
+      ],
+      "action": "逐项核对分母传播，登记重做所缺资源。"
+    }
+  ],
+  "final_contract": [
+    {
+      "sources": [
+        {
+          "file": "case.json",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/output_contract"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "file": "result.json",
+          "from": "output",
+          "at": {
+            "kind": "json_pointer",
+            "pointer": "/deliverables"
+          }
+        }
+      ]
+    }
+  ]
+}

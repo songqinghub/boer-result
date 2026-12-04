@@ -1,0 +1,7 @@
+status=effective run=P02 phase=pilot group=A version=2.4.1 split=validation threshold=35 mV
+status=configured run=E17 phase=evaluation group=A version=2.4.1 split=test threshold=40 mV
+status=effective run=E17 phase=evaluation group=A version=2.4.1 split=test threshold=35 mV
+status=effective run=E17 phase=evaluation group=A version=2.4.1 split=test seed=19 repeats=1
+status=effective run=E17 phase=evaluation group=B version=2.4.1 split=test seed=19 repeats=1
+status=measured run=P02 phase=pilot group=A version=2.4.1 split=validation latency=35 ms
+status=measured run=E17 phase=evaluation group=A version=2.4.1 split=test latency=35 ms

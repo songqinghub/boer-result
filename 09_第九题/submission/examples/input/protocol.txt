@@ -1,0 +1,10 @@
+合成实验操作规程。
+输入为 VibWindows v2.1 的振动时间窗。
+对每个窗口减去窗口内均值，计算以 mV 表示的 RMS。
+A 组仅接受 RMS 不超过所记录阈值的窗口，将接受名单写入窗口索引。
+B 组使用冻结的 Fixed Gate v1.0 操作生成比较索引。两组共享同一测试窗和处理预算。
+环境为 CPU 运行，Python 3.11.7 和 VibGate 2.4.1。
+测试按固定排序、单次运行，A、B 两组共用种子。
+重做命令为 python run_gate.py --manifest vibwindows-v2.1.json --split test --seed 19。
+现有汇总可用于复算比例。归档缺少原始波形、冻结 B 组实现和 run_gate.py。
+窗口采样率变动时，需重新核对阈值适用性。

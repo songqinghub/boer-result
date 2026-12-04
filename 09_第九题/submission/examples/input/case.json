@@ -1,0 +1,129 @@
+{
+  "case_id": 909,
+  "task_file": "task.md",
+  "research_files": [
+    "data/task.md"
+  ],
+  "research_pointers": [
+    "/research/environment"
+  ],
+  "research": {
+    "environment": {
+      "run": "E17",
+      "phase": "evaluation",
+      "version": "2.4.1",
+      "python": "3.11.7",
+      "library": "VibGate 2.4.1"
+    }
+  },
+  "output_contract": {
+    "result_schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "case_id",
+        "status",
+        "deliverables",
+        "notes",
+        "evidence",
+        "uncertainty",
+        "changes"
+      ],
+      "properties": {
+        "case_id": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "failed"
+          ]
+        },
+        "deliverables": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "chapter",
+            "parameter_table"
+          ],
+          "properties": {
+            "chapter": {
+              "type": "string",
+              "format": "relative-path"
+            },
+            "parameter_table": {
+              "type": "string",
+              "format": "relative-path"
+            }
+          }
+        },
+        "notes": {
+          "type": "object",
+          "required": [
+            "primary_n",
+            "secondary_n",
+            "threshold"
+          ],
+          "properties": {
+            "primary_n": {
+              "type": "integer"
+            },
+            "secondary_n": {
+              "type": "integer"
+            },
+            "threshold": {
+              "type": "string"
+            }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "uncertainty": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "type",
+              "at",
+              "detail"
+            ],
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "at": {
+                "type": "string"
+              },
+              "detail": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "changes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "required_artifacts": [
+      {
+        "path": "section.md",
+        "result_pointer": "/deliverables/chapter"
+      },
+      {
+        "path": "parameters.md",
+        "result_pointer": "/deliverables/parameter_table"
+      }
+    ]
+  }
+}
