@@ -1,0 +1,89 @@
+{
+  "commands": 24,
+  "checks": [
+    {
+      "test": "decimal-figure",
+      "expected": [],
+      "actual": {
+        "text": "The current was 0.5 A. See Fig. 2.\n\n- The result is shown.\n",
+        "targeted_alerts": []
+      },
+      "evidence": "decimal-figure"
+    },
+    {
+      "test": "equivalent-range",
+      "expected": [],
+      "actual": {
+        "text": "The drift was 3 to 5 mV.\n",
+        "targeted_alerts": []
+      },
+      "evidence": "equivalent-range"
+    },
+    {
+      "test": "equal-threshold",
+      "expected": [],
+      "actual": {
+        "text": "Drift occurred at p≤0.05.\n",
+        "targeted_alerts": []
+      },
+      "evidence": "equal-threshold"
+    },
+    {
+      "test": "threshold-change",
+      "expected": [
+        "inequality"
+      ],
+      "actual": {
+        "text": "Drift occurred at p≤0.05.\n",
+        "targeted_alerts": [
+          "inequality"
+        ]
+      },
+      "evidence": "threshold-change"
+    },
+    {
+      "test": "equivalent-group-order",
+      "expected": [],
+      "actual": {
+        "text": "Group B showed 8 mV and Group A showed 3 to 5 mV.\n",
+        "targeted_alerts": []
+      },
+      "evidence": "equivalent-group-order"
+    },
+    {
+      "test": "same-citation-support",
+      "expected": [],
+      "actual": {
+        "text": "The samples were incubated [3], whereas noise was monitored [4].\n",
+        "targeted_alerts": []
+      },
+      "evidence": "same-citation-support"
+    },
+    {
+      "test": "authorized-move",
+      "expected": "mapped occurrence in M0002",
+      "actual": [
+        {
+          "action": "move",
+          "to": "M0002",
+          "reason": "The task allows merging the definition into M0002.",
+          "row": "M0001"
+        }
+      ],
+      "evidence": "authorized-move"
+    },
+    {
+      "test": "authorized-delete",
+      "expected": "record actual source of authorization",
+      "actual": [
+        {
+          "action": "delete",
+          "reason": "The author marked the term as an obsolete duplicate.",
+          "evidence": "edit-request.md lines 1–2",
+          "row": "M0001"
+        }
+      ],
+      "evidence": "authorized-delete"
+    }
+  ]
+}

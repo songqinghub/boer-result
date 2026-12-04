@@ -1,0 +1,136 @@
+{
+  "commands": 64,
+  "checks": [
+    {
+      "test": "Minimal original-to-delivery run",
+      "expected": "grammar, unchanged hedge, default contract",
+      "actual": "checked",
+      "evidence": "minimal"
+    },
+    {
+      "test": "Unavailable source and unknown register",
+      "expected": "available abstract delivered, locations recorded",
+      "actual": "Abstract line 1 delivered in neutral academic English. The target genre and full manuscript are unavailable.",
+      "evidence": "missing-and-unknown"
+    },
+    {
+      "test": "Invalid UTF-8 segment",
+      "expected": "line and byte span plus readable partial result",
+      "actual": {
+        "file": "manuscript.md",
+        "kind": "encoding",
+        "line": 2,
+        "bytes": [
+          24,
+          25
+        ],
+        "reason": "invalid start byte"
+      },
+      "evidence": "invalid-encoding"
+    },
+    {
+      "test": "Long source",
+      "expected": "batch scope and unfinished section range",
+      "actual": 880,
+      "evidence": "long-progress"
+    },
+    {
+      "test": "Sentence boundary",
+      "expected": "English adjacency and literal list/formula structure",
+      "actual": "We measured charge retention (CRT).The result may be biased.\n\n- The charge-retention process remained measurable.\n\n$$\nQ=2x.\n$$\n",
+      "evidence": "sentence-boundary"
+    },
+    {
+      "test": "Controlled term disappearance",
+      "expected": "candidate identifies source row",
+      "actual": [],
+      "evidence": "term-missing"
+    },
+    {
+      "test": "Term carried by a split",
+      "expected": "no disappearance alert",
+      "actual": [],
+      "evidence": "term-split"
+    },
+    {
+      "test": "Conflicting controlled forms",
+      "expected": "stop conflicted normalization and preserve sentence",
+      "actual": [
+        {
+          "row": "M0001",
+          "issue": "M0001: glossary.json proposes CRT; author-notes.md line 2 proposes CAR. Confirm the referent."
+        }
+      ],
+      "evidence": "term-conflict"
+    },
+    {
+      "test": "range-lost",
+      "expected": "range",
+      "actual": [
+        "numbers",
+        "relations"
+      ],
+      "evidence": "range-lost"
+    },
+    {
+      "test": "group-swapped",
+      "expected": "group_order",
+      "actual": [],
+      "evidence": "group-swapped"
+    },
+    {
+      "test": "relation-changed",
+      "expected": "inequality",
+      "actual": [],
+      "evidence": "relation-changed"
+    },
+    {
+      "test": "citation-moved",
+      "expected": "citation_support",
+      "actual": [
+        "numbers"
+      ],
+      "evidence": "citation-moved"
+    },
+    {
+      "test": "only-scope",
+      "expected": "semantic counterexample flagged from operator labels and repaired",
+      "actual": [
+        "claim:1:scope",
+        "scope_cues"
+      ],
+      "evidence": "only-scope"
+    },
+    {
+      "test": "may-will",
+      "expected": "semantic counterexample flagged from operator labels and repaired",
+      "actual": [
+        "claim:1:strength",
+        "claim:1:relation",
+        "scope_cues"
+      ],
+      "evidence": "may-will"
+    },
+    {
+      "test": "association-causality",
+      "expected": "semantic counterexample flagged from operator labels and repaired",
+      "actual": [
+        "claim:1:strength",
+        "claim:1:relation",
+        "scope_cues"
+      ],
+      "evidence": "association-causality"
+    },
+    {
+      "test": "non-detection-equivalence",
+      "expected": "semantic counterexample flagged from operator labels and repaired",
+      "actual": [
+        "claim:1:strength",
+        "claim:1:relation",
+        "claim:1:scope",
+        "scope_cues"
+      ],
+      "evidence": "non-detection-equivalence"
+    }
+  ]
+}
