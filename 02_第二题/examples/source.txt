@@ -1,0 +1,5 @@
+Timing in a synthetic telemetry test
+
+The reference channel settled at 10 ms, whereas the trial channel settled at 12 ms [3]. Drift may occur only above 2 kHz.
+
+The estimator uses $t=t_2-t_1$ (Eq. 1). See https://example.org/log(a)?mode=A#p2 and DOI 10.1234/Trial(2).
